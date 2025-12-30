@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>About Me</title>
+
+<style>
+/* ===== GLOBAL ===== */
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:hsl(0, 0%, 96%);
+}
+
+/* ===== BANNER ===== */
+.banner{
+  height:350px;
+  background-image:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("Japanese_battleship_Yamato_running_trials_off_Bungo_Strait,_20_October_1941.jpg");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+  background:#222;
+  padding:15px;
+  text-align:center;
+}
+
+nav a{
+  color:white;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+nav a:hover{
+  color:#f39c12;
+}
+
+/* ===== CONTENT ===== */
+.content{
+  padding:40px;
+  max-width:1000px;
+  margin:auto;
+  background:white;
+}
+
+h1,h2{
+  color:#222;
+}
+
+/* ===== PROFILE ===== */
+.profile{
+  display:flex;
+  gap:30px;
+  align-items:flex-start;
+  margin-top:30px;
+}
+
+.profile img{
+  width:220px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+/* ===== TABLE ===== */
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+td{
+  border:1px solid #ccc;
+  padding:10px;
+  vertical-align:top;
+}
+
+td:first-child{
+  width:180px;
+  font-weight:bold;
+  background:#f7f7f7;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:#222;
+  color:white;
+  text-align:center;
+  padding:15px;
+  margin-top:40px;
+}
+
+/* ===== RESPONSIVE (HP) ===== */
+@media (max-width:768px){
+  .profile{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .profile img{
+    width:180px;
+  }
+
+  td:first-child{
+    width:auto;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="banner"></div>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="yamato.html">IJN Yamato</a>
+  <a href="bismarck.html">KMS Bismarck</a>
+  <a href="missouri.html">USS Missouri</a>
+  <a href="kinggeorge.html">HMS King George V</a>
+  <a href="about.html">About Me</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="content">
+  <h1>About Me</h1>
+
+  <div class="profile">
+    <img src="d99be4a3-5366-4727-a3d2-7c4ea7e70690.jpg" alt="Foto Profil">
+
+    <table>
+      <tr><td>Nama</td><td>Hazril Gilang Ramadhan</td></tr>
+      <tr><td>Umur</td><td>19 Tahun</td></tr>
+      <tr><td>Jenis Kelamin</td><td>Laki-laki</td></tr>
+      <tr><td>Hobi</td><td>Main game, belajar sejarah, ngoding</td></tr>
+      <tr><td>Tempat Kuliah</td><td>Universitas Pamulang</td></tr>
+      <tr><td>Fakultas</td><td>Ilmu Komputer</td></tr>
+      <tr><td>Jurusan</td><td>Sistem Informasi</td></tr>
+      <tr><td>Email</td><td>hazril@example.com</td></tr>
+      <tr>
+        <td>Sosial Media</td>
+        <td>
+          Instagram: @hazrilgr<br>
+          GitHub: github.com/hazril
+        </td>
+      </tr>
+    </table>
+  </div>
+
+  <p style="margin-top:30px">
+    Website ini dibuat sebagai tugas UAS mata kuliah Pemrograman Web dengan tema
+    <strong>Sejarah Kapal Tempur (Battleship)</strong>.
+  </p>
+</div>
+
+<footer>
+© 2025 Hazril Gilang Ramadhan | NIM 251011701235 | SIF013
+</footer>
+
+</body>
+</html>
